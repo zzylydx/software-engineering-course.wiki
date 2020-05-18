@@ -1,6 +1,6 @@
 ## Getting Started
 
-* [大数据](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+* [大数据](https://github.com/zzylydx/software-engineering-course/wiki/%E5%A4%A7%E6%95%B0%E6%8D%AE)
     * [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
     * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
 * [API Reference](http://onevcat.github.io/Kingfisher/)

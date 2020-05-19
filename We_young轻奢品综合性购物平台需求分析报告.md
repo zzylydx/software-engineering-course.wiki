@@ -91,4 +91,4 @@ Windows以及所需的各类环境配置，MySQL、php和JavaScript。
 
 ## 附录A：简易界面图
 ### 登录界面：
-![登录界面](需求分析---image/登录界面.png)
+![登录界面](https://github.com/zzylydx/software-engineering-course/blob/master/%E9%9C%80%E6%B1%82%E5%88%86%E6%9E%90---image/%E7%99%BB%E5%BD%95%E7%95%8C%E9%9D%A2.png)

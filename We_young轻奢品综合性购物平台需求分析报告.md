@@ -15,7 +15,7 @@
 ### 1.5 术语与缩写解释
 
 |编写、术语|解释|
-|----|----|----|
+|---|----|
 |REQ|需求，Require|
 |RD|需求开发， Require Development|
 |PRS|产品需求规格，Product Require Standard|

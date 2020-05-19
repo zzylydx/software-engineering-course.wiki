@@ -92,3 +92,27 @@ Windows以及所需的各类环境配置，MySQL、php和JavaScript。
 ## 附录A：简易界面图
 ### 登录界面：
 ![登录界面](https://github.com/zzylydx/software-engineering-course/blob/master/%E9%9C%80%E6%B1%82%E5%88%86%E6%9E%90---image/%E7%99%BB%E5%BD%95%E7%95%8C%E9%9D%A2.png)
+
+### 注册界面：
+![注册界面](https://github.com/zzylydx/software-engineering-course/blob/master/%E9%9C%80%E6%B1%82%E5%88%86%E6%9E%90---image/%E6%B3%A8%E5%86%8C%E7%95%8C%E9%9D%A2.png)
+
+### 管理员界面：
+![管理员界面](https://github.com/zzylydx/software-engineering-course/blob/master/%E9%9C%80%E6%B1%82%E5%88%86%E6%9E%90---image/%E7%AE%A1%E7%90%86%E5%91%98%E7%95%8C%E9%9D%A2.png)
+
+### 主页：
+![主页](https://github.com/zzylydx/software-engineering-course/blob/master/%E9%9C%80%E6%B1%82%E5%88%86%E6%9E%90---image/%E4%B8%BB%E9%A1%B5.png)
+
+### 男士专区：
+![男士专区](https://github.com/zzylydx/software-engineering-course/blob/master/%E9%9C%80%E6%B1%82%E5%88%86%E6%9E%90---image/%E7%94%B7%E5%A3%AB%E4%B8%93%E5%8C%BA.png)
+
+### 女士专区：
+![女士专区](https://github.com/zzylydx/software-engineering-course/blob/master/%E9%9C%80%E6%B1%82%E5%88%86%E6%9E%90---image/%E5%A5%B3%E5%A3%AB%E4%B8%93%E5%8C%BA.png)
+
+### 分类专区：
+![分类专区](https://github.com/zzylydx/software-engineering-course/blob/master/%E9%9C%80%E6%B1%82%E5%88%86%E6%9E%90---image/%E5%88%86%E7%B1%BB%E4%B8%93%E5%8C%BA.png)
+
+### 购物车：
+![购物车](https://github.com/zzylydx/software-engineering-course/blob/master/%E9%9C%80%E6%B1%82%E5%88%86%E6%9E%90---image/%E8%B4%AD%E7%89%A9%E8%BD%A6.png)
+
+### 联系我们：
+![联系我们](https://github.com/zzylydx/software-engineering-course/blob/master/%E9%9C%80%E6%B1%82%E5%88%86%E6%9E%90---image/%E8%81%94%E7%B3%BB%E6%88%91%E4%BB%AC.png)

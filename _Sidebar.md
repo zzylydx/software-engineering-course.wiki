@@ -1,14 +1,8 @@
 ## Getting Started
 
 * [大数据](https://github.com/zzylydx/software-engineering-course/wiki/%E5%A4%A7%E6%95%B0%E6%8D%AE)
-    * [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-    * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* [API Reference](http://onevcat.github.io/Kingfisher/)
 
-## Migration Guide
-
-* [3.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
-* [2.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
+* [需求分析](https://github.com/zzylydx/software-engineering-course/wiki/We_young%E8%BD%BB%E5%A5%A2%E5%93%81%E7%BB%BC%E5%90%88%E6%80%A7%E8%B4%AD%E7%89%A9%E5%B9%B3%E5%8F%B0%E9%9C%80%E6%B1%82%E5%88%86%E6%9E%90%E6%8A%A5%E5%91%8A)
 
 ## Communication
 

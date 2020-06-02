@@ -3,9 +3,11 @@
    云计算是一种按使用量来付费的模式，这种模式提供可用的、便捷的、按需的网络访问， 进入可配置的计算资源共享池（资源包括网络，服务器，存储，应用软件，服务），这些资源能够被快速提供，只需投入很少的管理工作，或与服务供应商进行很少的交互。云计算它消除了维护昂贵的计算硬件、专用空间和软件的需要，是一种执行大规模和复杂计算的强大技术。本文回顾了云计算中大数据的兴起现如今，云计算已经渗透到我们生活的方方面面了。本次报告将聚焦于云计算与软件的交互融合，旨在了解云计算时代软件的发展，以及与云计算技术结合的软件将会为国家，企业，用户带来什么。需要大型计算基础设施来确保成功的数据处理和分析。
 ## Abstract:
 
+
     Cloud computing is a pay as you use model, which provides available, convenient, and on-demand network access and access to configurable computing resource sharing pool (resources include network, server, storage, application software, and services). These resources can be provided quickly, with little management work or interaction with service providers. Cloud computing, which eliminates the need to maintain expensive computing hardware, dedicated space and software, is a powerful technology to perform large-scale and complex computing. This paper reviews the rise of big data in cloud computing. Now, cloud computing has penetrated into all aspects of our lives. This report will focus on the interaction and integration of cloud computing and software, aiming to understand the development of software in the cloud computing era, and what software combined with cloud computing technology will bring to the country, enterprises and users. A large computing infrastructure is needed to ensure successful data processing and analysis
 ## 简介
    云计算和我们的关系非常的密切，在我们日常生活中都会运用到云计算，并且云计算已经丰富了我们的日常生活。在我们工作中，数据的统计，销售的分析，都逐步使用云计算方式进行，我们时常会听到使用的云盘，或者是我们手机上使用的云存储设备，都是通过云计算技术而来。云计算为我们的生活带来了很多方便，它既可以帮助我们存储工具，同时还能够帮我们了解更多的内容甚至可以帮助我们进行备份，这些都是云计算的功劳。本次报告将聚焦于云计算技术与软件的交互融合，报告简要的讲述了云计算技术的起源、发展、现状等基本情况，云计算的主要发展方向，大数据背景下软件技术在社会中的具体应用研究。此外我们还概述了云计算技术在中国的发展，以及具体举例了云计算技术在中的应用，最后我们概述了云计算技术的应用开发框架。
+
 ## 云计算概述
 ### 起源
    云计算的历史，可以追溯到1956年，ChristopherStrachey发表了一篇有关于虚拟化的论文，因为正式提出虚拟化。虚拟化则是今天云计算基础架构的核心，是云计算发展的基础。而后随着网络技术的发展，逐渐孕育了云计算的萌芽。
@@ -60,31 +62,32 @@
 ## 云计算应用开发框架概述
 hadoop
 
-1）HDFS
+
+1. HDFS
 一个提供高可用的获取应用数据的分布式文件系统。
-2）MapReduce
+2. MapReduce
 一个并行处理大数据集的编程模型。
-3）HBase
+3. HBase
 一个可扩展的分布式数据库，支持大表的结构化数据存储。是一个建立在 HDFS 之上的，面向列的 NoSQL 数据库，用于快速读/写大量数据。
-4）Hive
+4. Hive
 一个建立在 Hadoop 上的数据仓库基础构架。它提供了一系列的工具；可以用来进行数据提取转化加载（ETL），这是一种可以存储、查询和分析存储在 Hadoop 中的大规模数据的机制。
 Hive 定义了简单的类 SQL 查询语言，称为 HQL，它允许不熟悉 MapReduce 的开发人员也能编写数据查询语句，然后这些语句被翻译为 Hadoop 上面的 MapReduce 任务。
-5）Mahout
+5. Mahout
 可扩展的机器学习和数据挖掘库。它提供的 MapReduce 包含很多实现方法，包括聚类算法、回归测试、统计建模。
-6）Pig
+6. Pig
 一个支持并行计算的高级的数据流语言和执行框架。它是 MapReduce 编程的复杂性的抽象。Pig 平台包括运行环境和用于分析 Hadoop 数据集的脚本语言（PigLatin）。其编译器将 PigLatin 翻译成 MapReduce 程序序列。
-7）Zookeeper
+7. Zookeeper
 —个应用于分布式应用的高性能的协调服务。它是一个为分布式应用提供一致性服务的软件，提供的功能包括配置维护、域名服务、分布式同步、组服务等。
-8）Amban一个基于 Web 的工具，用来供应、管理和监测 Hadoop 集群，包括支持 HDFS、MapReduceAHive、HCatalog、HBase、ZooKeeperAOozie、Pig 和 Sqoop 。Ambari 也提供了一个可视的仪表盘来查看集群的健康状态，并且能够使用户可视化地查看 MapReduce、Pig 和 Hive 应用来诊断其性能特征。
-9）Hadoop 的生态圈还包括以下几个框架，用来与其他企业融合。
+8. Amban一个基于 Web 的工具，用来供应、管理和监测 Hadoop 集群，包括支持 HDFS、MapReduceAHive、HCatalog、HBase、ZooKeeperAOozie、Pig 和 Sqoop 。Ambari 也提供了一个可视的仪表盘来查看集群的健康状态，并且能够使用户可视化地查看 MapReduce、Pig 和 Hive 应用来诊断其性能特征。
+9. Hadoop 的生态圈还包括以下几个框架，用来与其他企业融合。
 Sqoop
 一个连接工具，用于在关系数据库、数据仓库和 Hadoop 之间转移数据。Sqoop 利用数据库技术描述架构，进行数据的导入/导出；利用 MapReduce 实现并行化运行和容错技术。
 Flume
 提供了分布式、可靠、高效的服务，用于收集、汇总大数据，并将单台计算机的大量数据转移到 HDFS。它基于一个简单而灵活的架构，并提供了数据流的流。它利用简单的可扩展的数据模型，将企业中多台计算机上的数据转移到 Hadoop。
 ## 参考目录
 
-[1]Fuzzy keyword search over en-crypted data in cloud computing. LI J,WANG Q,WANG C,et al. INFOCOM’’10 . 2010
-[2]All-pairs:an abstraction for data-intensive computing on campus grids. MORETTI C,BUI H,HOLLINGSWORTH K,et al. IEEE Transactions on Parallel and Distributed Systems . 2010
+[1] Fuzzy keyword search over en-crypted data in cloud computing. LI J,WANG Q,WANG C,et al. INFOCOM’’10 . 2010
+[2] All-pairs:an abstraction for data-intensive computing on campus grids. MORETTI C,BUI H,HOLLINGSWORTH K,et al. IEEE Transactions on Parallel and Distributed Systems . 2010
 [3]Resource load based stochasticDAGs scheduling mechanism for grid environment. DONG F,,LUO J,SONG A,et al. HPCC 10 . 2010
 [4]NETOP:a non-cooperative game basedtopology optimization model towards improving search performance. ZHOU J,LUO J,SONG A. Journal of Internet Technology .
 [5]Google investor relations. http://investor.google.com/financial . 2011

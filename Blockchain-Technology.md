@@ -11,7 +11,7 @@
 境下进行可信交易<sup>[5]</sup>。中本聪提出了一种完全通过点对点技术实现的电子现金系统，它使得在线支付能够直接由一方发起并支付给另外一方，中间不需要通过任何的金融机构。
 
 ### 交易
-![transaction]()
+![transaction](https://github.com/zzylydx/software-engineering-course/blob/master/%E5%8C%BA%E5%9D%97%E9%93%BE%E6%8A%80%E6%9C%AF/transaction.png)
 
 ## 参考文献
 [1]程书芝, 师文轩, & 刘俪婷. (2016). 区块链技术综述.  

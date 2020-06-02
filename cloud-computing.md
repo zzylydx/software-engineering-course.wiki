@@ -2,6 +2,7 @@
 ## 摘要：
    云计算是一种按使用量来付费的模式，这种模式提供可用的、便捷的、按需的网络访问， 进入可配置的计算资源共享池（资源包括网络，服务器，存储，应用软件，服务），这些资源能够被快速提供，只需投入很少的管理工作，或与服务供应商进行很少的交互。云计算它消除了维护昂贵的计算硬件、专用空间和软件的需要，是一种执行大规模和复杂计算的强大技术。本文回顾了云计算中大数据的兴起现如今，云计算已经渗透到我们生活的方方面面了。本次报告将聚焦于云计算与软件的交互融合，旨在了解云计算时代软件的发展，以及与云计算技术结合的软件将会为国家，企业，用户带来什么。需要大型计算基础设施来确保成功的数据处理和分析。
 ## Abstract:
+
     Cloud computing is a pay as you use model, which provides available, convenient, and on-demand network access and access to configurable computing resource sharing pool (resources include network, server, storage, application software, and services). These resources can be provided quickly, with little management work or interaction with service providers. Cloud computing, which eliminates the need to maintain expensive computing hardware, dedicated space and software, is a powerful technology to perform large-scale and complex computing. This paper reviews the rise of big data in cloud computing. Now, cloud computing has penetrated into all aspects of our lives. This report will focus on the interaction and integration of cloud computing and software, aiming to understand the development of software in the cloud computing era, and what software combined with cloud computing technology will bring to the country, enterprises and users. A large computing infrastructure is needed to ensure successful data processing and analysis
 ## 简介
    云计算和我们的关系非常的密切，在我们日常生活中都会运用到云计算，并且云计算已经丰富了我们的日常生活。在我们工作中，数据的统计，销售的分析，都逐步使用云计算方式进行，我们时常会听到使用的云盘，或者是我们手机上使用的云存储设备，都是通过云计算技术而来。云计算为我们的生活带来了很多方便，它既可以帮助我们存储工具，同时还能够帮我们了解更多的内容甚至可以帮助我们进行备份，这些都是云计算的功劳。本次报告将聚焦于云计算技术与软件的交互融合，报告简要的讲述了云计算技术的起源、发展、现状等基本情况，云计算的主要发展方向，大数据背景下软件技术在社会中的具体应用研究。此外我们还概述了云计算技术在中国的发展，以及具体举例了云计算技术在中的应用，最后我们概述了云计算技术的应用开发框架。
@@ -81,6 +82,7 @@ Sqoop
 Flume
 提供了分布式、可靠、高效的服务，用于收集、汇总大数据，并将单台计算机的大量数据转移到 HDFS。它基于一个简单而灵活的架构，并提供了数据流的流。它利用简单的可扩展的数据模型，将企业中多台计算机上的数据转移到 Hadoop。
 ## 参考目录
+
 [1]Fuzzy keyword search over en-crypted data in cloud computing. LI J,WANG Q,WANG C,et al. INFOCOM’’10 . 2010
 [2]All-pairs:an abstraction for data-intensive computing on campus grids. MORETTI C,BUI H,HOLLINGSWORTH K,et al. IEEE Transactions on Parallel and Distributed Systems . 2010
 [3]Resource load based stochasticDAGs scheduling mechanism for grid environment. DONG F,,LUO J,SONG A,et al. HPCC 10 . 2010

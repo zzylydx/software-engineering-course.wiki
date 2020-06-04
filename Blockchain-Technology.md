@@ -65,5 +65,5 @@ system based on blockchain[C]// IEEE, International Conference on Consumer Elect
 [7]https://blockchainlab.com/pdf/Ethereum_white_paper-a_next_generation_smart_contract_and_decentralized_application_platform-vitalik-buterin.pdf     
 [8]EOS.IO Technical White Paper v2 https://github.com/EOSIO/Documentation/blob/master/TechnicalWhitePaper.md   
 [9]侯周国,梁欢.区块链技术发展现状及特色应用研究[J].科技创新与应用,2019(30):18-20+23.   
-[10]深度解读 2019 全球区块链产业现状，寻找 2020 年行业机会 https://www.chainnews.com/articles/371182454495.htm
+[10]深度解读 2019 全球区块链产业现状，寻找 2020 年行业机会 https://www.chainnews.com/articles/371182454495.htm   
 [11]中国区块链金融应用与发展研究报告（2020）http://www.nifa.org.cn/nifa/2955675/2955761/2987387/2020041417154589658.pdf

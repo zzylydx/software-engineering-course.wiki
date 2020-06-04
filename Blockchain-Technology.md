@@ -14,7 +14,7 @@
 在比特币网络中，货币就是一串数字签名。它的基本交易方式分为交易输入和交易输出。交易输出是比特币不可分割的基本组合，记录在区块链上，并被整个网络认可有效。 比特币全节点跟踪所有可找到的和可使用的输出，称为 “未花费的交易输出”（unspent transaction outputs），即UTXO<sup>[6]</sup>。
 ![transaction](https://github.com/zzylydx/software-engineering-course/blob/master/%E5%8C%BA%E5%9D%97%E9%93%BE%E6%8A%80%E6%9C%AF/transaction.png)
 也就是说用户不会收到具体的交易金额存储到自己的账户中，而是会以UTXO的形式散列在比特币网络中，这些UTXO可以用钱包所控制的其中一个密钥消费，从而产生交易输出。而UTXO的拥有者需要对这个交易输出进行签名，并且需要将之前的一个完整交易哈希，得到其哈希值用于计算签名。这样的话整个交易串就连接了起来，如果之前的交易有被篡改，那么之后的计算将不被满足。
-![transaction](https://github.com/zzylydx/software-engineering-course/blob/master/%E5%8C%BA%E5%9D%97%E9%93%BE%E6%8A%80%E6%9C%AF/transaction2.png)
+![transaction2](https://github.com/zzylydx/software-engineering-course/blob/master/%E5%8C%BA%E5%9D%97%E9%93%BE%E6%8A%80%E6%9C%AF/transaction2.png)
 
 ### 区块链2.0---以太坊
   

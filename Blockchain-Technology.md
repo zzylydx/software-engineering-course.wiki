@@ -2,7 +2,7 @@
 
 ## Abstract
 
-## 区块链的发展历史
+## 区块链技术概述
 
 ### 区块链1.0---比特币
 比特币一是构成数字货币生态系统基础的概念和技术的总称，二是货币单位，用于在比特币网络中的参与者之间存储和传递价值。比特币用户主要通过在互联网上使用比特币协议进行通信，也可以使用其他传输网络。比特币协议栈是开源软件，可以在各种计算设备（包括笔记本电脑和智能手机）上运行，易于被人接受。
@@ -32,6 +32,11 @@ EOS.IO软件引入了一种新的区块链架构，旨在实现分散式应用�
 
 ![EOS.IO](https://github.com/zzylydx/software-engineering-course/blob/master/%E5%8C%BA%E5%9D%97%E9%93%BE%E6%8A%80%E6%9C%AF/EOS.IO.jpg)
 
+### 现状
+从技术层面，区块链的数据可追踪性、数据不可篡改性这两个技术特点的应用最为普遍；行业中以私有链和联盟链的率先应用为主。硅谷洞察研究院发现，金融领域中，区块链技术已经应用于交易与支付、供应链金融、保险、贸易金融、投融资等分支领域。金融领域之外，区块链技术也已开始与制造、医疗、财会、政府服务等领域结合并落地[10]。   
+
+但是，区块链技术与行业的结合，也面临种种挑战。例如，技术层面，区块链技术面临如何实现扩展性、保证安全性等挑战。扩展性方面的挑战主要在于如何提高基于区块链的交易的吞吐量，同时降低交易的确认延迟。无论是金融领域的高频支付，还是处理医疗行业的海量数据，都需要保证教育的吞吐量与效率，因此大规模的行业落地仍需要区块链技术在可扩展性方面的进一步成熟。
+
 ## 参考文献
 [1]程书芝, 师文轩, & 刘俪婷. (2016). 区块链技术综述.  
 [2]何蒲,于戈,张岩峰,鲍玉斌.区块链技术与应用前瞻综述[J].计算机科学,2017,44(04):1-7+15.    
@@ -41,5 +46,6 @@ EOS.IO软件引入了一种新的区块链架构，旨在实现分散式应用�
 system based on blockchain[C]// IEEE, International Conference on Consumer Electronics - Berlin. 2015.  
 [6]https://github.com/bitcoinbook/bitcoinbook/blob/develop/book.asciidoc
 [7]https://blockchainlab.com/pdf/Ethereum_white_paper-a_next_generation_smart_contract_and_decentralized_application_platform-vitalik-buterin.pdf  
-
 [8]EOS.IO Technical White Paper v2 https://github.com/EOSIO/Documentation/blob/master/TechnicalWhitePaper.md
+[9]侯周国,梁欢.区块链技术发展现状及特色应用研究[J].科技创新与应用,2019(30):18-20+23.
+[10]深度解读 2019 全球区块链产业现状，寻找 2020 年行业机会 https://www.chainnews.com/articles/371182454495.htm

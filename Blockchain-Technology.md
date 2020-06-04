@@ -33,7 +33,7 @@ EOS.IO软件引入了一种新的区块链架构，旨在实现分散式应用�
 ![EOS.IO](https://github.com/zzylydx/software-engineering-course/blob/master/%E5%8C%BA%E5%9D%97%E9%93%BE%E6%8A%80%E6%9C%AF/EOS.IO.jpg)
 
 ### 现状
-从技术层面，区块链的数据可追踪性、数据不可篡改性这两个技术特点的应用最为普遍；行业中以私有链和联盟链的率先应用为主。硅谷洞察研究院发现，金融领域中，区块链技术已经应用于交易与支付、供应链金融、保险、贸易金融、投融资等分支领域。金融领域之外，区块链技术也已开始与制造、医疗、财会、政府服务等领域结合并落地[10]。   
+从技术层面，区块链的数据可追踪性、数据不可篡改性这两个技术特点的应用最为普遍；行业中以私有链和联盟链的率先应用为主。硅谷洞察研究院发现，金融领域中，区块链技术已经应用于交易与支付、供应链金融、保险、贸易金融、投融资等分支领域。金融领域之外，区块链技术也已开始与制造、医疗、财会、政府服务等领域结合并落地<sup>[10]</sup>。   
 
 但是，区块链技术与行业的结合，也面临种种挑战。例如，技术层面，区块链技术面临如何实现扩展性、保证安全性等挑战。扩展性方面的挑战主要在于如何提高基于区块链的交易的吞吐量，同时降低交易的确认延迟。无论是金融领域的高频支付，还是处理医疗行业的海量数据，都需要保证教育的吞吐量与效率，因此大规模的行业落地仍需要区块链技术在可扩展性方面的进一步成熟。
 
@@ -45,7 +45,7 @@ EOS.IO软件引入了一种新的区块链架构，旨在实现分散式应用�
 [5]Fujimura S, Watanabe H, Nakadaira A, et al. BRIGHT: A concept for a decentralized rights management
 system based on blockchain[C]// IEEE, International Conference on Consumer Electronics - Berlin. 2015.  
 [6]https://github.com/bitcoinbook/bitcoinbook/blob/develop/book.asciidoc
-[7]https://blockchainlab.com/pdf/Ethereum_white_paper-a_next_generation_smart_contract_and_decentralized_application_platform-vitalik-buterin.pdf  
-[8]EOS.IO Technical White Paper v2 https://github.com/EOSIO/Documentation/blob/master/TechnicalWhitePaper.md
-[9]侯周国,梁欢.区块链技术发展现状及特色应用研究[J].科技创新与应用,2019(30):18-20+23.
+[7]https://blockchainlab.com/pdf/Ethereum_white_paper-a_next_generation_smart_contract_and_decentralized_application_platform-vitalik-buterin.pdf     
+[8]EOS.IO Technical White Paper v2 https://github.com/EOSIO/Documentation/blob/master/TechnicalWhitePaper.md   
+[9]侯周国,梁欢.区块链技术发展现状及特色应用研究[J].科技创新与应用,2019(30):18-20+23.   
 [10]深度解读 2019 全球区块链产业现状，寻找 2020 年行业机会 https://www.chainnews.com/articles/371182454495.htm

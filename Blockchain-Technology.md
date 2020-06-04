@@ -24,14 +24,17 @@
 
 以太坊的目的是创建一种去中心化应用的协议，提供一套对大量的去中心化应用程序非常有用的新方案，特别强调快速开发，对小的和少数人使用的应用也非常安全（小而使用人少的应用容易被51%攻破），以及不同的应用程序之间能够有效的互动。以太坊可以说是区块链技术的进一步发展。
 
-### 
+### EOS.IO---区块链3.0
+
+EOS.IO软件引入了一种新的区块链架构，旨在实现分散式应用程序的垂直和水平扩展。这是通过创建可在其上构建应用程序的类似于操作系统的构造来实现的。该软件在数百个CPU内核或群集中提供帐户，身份验证，数据库，异步通信和应用程序调度。由此产生的技术是一种区块链架构，每秒可扩展至数百万笔交易，消除了用户费用，并允许快速，轻松地部署去中心化应用程序<sup>[8]</sup>。
 
 ## 参考文献
 [1]程书芝, 师文轩, & 刘俪婷. (2016). 区块链技术综述.  
 [2]何蒲,于戈,张岩峰,鲍玉斌.区块链技术与应用前瞻综述[J].计算机科学,2017,44(04):1-7+15.    
 [3]王硕.区块链技术在金融领域的研究现状及创新趋势分析[J].上海金融,2016(02):26-29.  
-[4]Nakamoto, S., & Bitcoin, A. (2008). A peer-to-peer electronic cash system. Bitcoin.–URL: https://bitcoin. org/bitcoin. pdf.    
+[4]Nakamoto, S., & Bitcoin, A. (2008). A peer-to-peer electronic cash system. Bitcoin.–URL: https://bitcoin.org/bitcoin. pdf.    
 [5]Fujimura S, Watanabe H, Nakadaira A, et al. BRIGHT: A concept for a decentralized rights management
 system based on blockchain[C]// IEEE, International Conference on Consumer Electronics - Berlin. 2015.  
 [6]https://github.com/bitcoinbook/bitcoinbook/blob/develop/book.asciidoc
 [7]https://blockchainlab.com/pdf/Ethereum_white_paper-a_next_generation_smart_contract_and_decentralized_application_platform-vitalik-buterin.pdf
+[8]EOS.IO Technical White Paper v2 https://github.com/EOSIO/Documentation/blob/master/TechnicalWhitePaper.md

@@ -40,5 +40,6 @@ EOS.IO软件引入了一种新的区块链架构，旨在实现分散式应用�
 [5]Fujimura S, Watanabe H, Nakadaira A, et al. BRIGHT: A concept for a decentralized rights management
 system based on blockchain[C]// IEEE, International Conference on Consumer Electronics - Berlin. 2015.  
 [6]https://github.com/bitcoinbook/bitcoinbook/blob/develop/book.asciidoc
-[7]https://blockchainlab.com/pdf/Ethereum_white_paper-a_next_generation_smart_contract_and_decentralized_application_platform-vitalik-buterin.pdf
+[7]https://blockchainlab.com/pdf/Ethereum_white_paper-a_next_generation_smart_contract_and_decentralized_application_platform-vitalik-buterin.pdf  
+
 [8]EOS.IO Technical White Paper v2 https://github.com/EOSIO/Documentation/blob/master/TechnicalWhitePaper.md

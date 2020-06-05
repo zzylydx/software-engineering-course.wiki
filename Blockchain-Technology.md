@@ -238,10 +238,11 @@ system based on blockchain[C]// IEEE, International Conference on Consumer Elect
 [10]深度解读 2019 全球区块链产业现状，寻找 2020 年行业机会 https://www.chainnews.com/articles/371182454495.htm   
 [11]中国区块链金融应用与发展研究报告（2020）http://www.nifa.org.cn/nifa/2955675/2955761/2987387/2020041417154589658.pdf
 [12]区块链金融应用发展白皮书 https://n0.sinaimg.cn/finance/9b213f90/20200421/QuKuaiLianJinRongYingYongFaZhanBaiPiShu.pdf
-[13]马士基和IBM在区块链上推出首个行业范围的跨境供应链解决方案 https://www-03.ibm.com/press/us/en/pressrelease/51712.wss
-[14]Ornua通过与巴克莱银行的合作完成世界首个区块链交易 https://www.ornua.com/ornua-completes-world-first-blockchain-trade-through-collaboration-with-barclays/
-[15]任安军.运用区块链改造我国票据市场的思考［J］．南方金融，2016（3）：39－42．
-[16]董屹, 唐华云, 张东.近期国际金融基础设施机构 区块链技术研究进展及重要观点[J].债券,2016(7).
-[17]郑超. 比特币:遥不可及的"理想主义"货币[J]. 现代经济:现代物业中旬刊, 2013(12):4-6.
+[13]马士基和IBM在区块链上推出首个行业范围的跨境供应链解决方案 https://www-03.ibm.com/press/us/en/pressrelease/51712.wss  
+[14]Ornua通过与巴克莱银行的合作完成世界首个区块链交易 https://www.ornua.com/ornua-completes-world-first-blockchain-trade-through-collaboration-with-barclays/  
+[15]任安军.运用区块链改造我国票据市场的思考［J］．南方金融，2016（3）：39－42．  
+[16]董屹, 唐华云, 张东.近期国际金融基础设施机构 区块链技术研究进展及重要观点[J].债券,2016(7).  
+[17]郑超. 比特币:遥不可及的"理想主义"货币[J]. 现代经济:现代物业中旬刊, 2013(12):4-6.  
 [18]Watanabe H, Fujimura S, Nakadaira A, et al. Blockchain contract: Securing a blockchain applied to smart
-contracts[C]// IEEE International Conference on Consumer Electronics. 2016.
+contracts[C]// IEEE International Conference on Consumer Electronics. 2016.  
+

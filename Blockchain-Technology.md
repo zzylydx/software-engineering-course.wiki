@@ -79,11 +79,9 @@ JPM Coin 的区块链支付结算工具，提供给白名单企业客户用于�
 中国工商银行基于区块链技术构建“中欧 e 单通”跨境区块链平台，联合港运公司、银行、监管机构、海关等多部门打造跨境贸易金融服务生态圈，实现单据流、信息流、资金流的流转和可追溯。
 
 <div align=center> 
-  < img src="
-https://github.com/zzylydx/software-engineering-course/blob/master/%E5%8C%BA%E5%9D%97%E9%93%BE%E6%8A%80%E6%9C%AF/bank.png
-" width="600">
-<center><br>中欧e单通解决方案</center>
-  </div>  
+  < img src="https://github.com/zzylydx/software-engineering-course/blob/master/%E5%8C%BA%E5%9D%97%E9%93%BE%E6%8A%80%E6%9C%AF/bank.png
+" width="600"><center><br>中欧e单通解决方案</center></div>
+  
 ## 参考文献
 [1]程书芝, 师文轩, & 刘俪婷. (2016). 区块链技术综述.  
 [2]何蒲,于戈,张岩峰,鲍玉斌.区块链技术与应用前瞻综述[J].计算机科学,2017,44(04):1-7+15.    

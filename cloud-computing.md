@@ -95,9 +95,9 @@ Flume
 提供了分布式、可靠、高效的服务，用于收集、汇总大数据，并将单台计算机的大量数据转移到 HDFS。它基于一个简单而灵活的架构，并提供了数据流的流。它利用简单的可扩展的数据模型，将企业中多台计算机上的数据转移到 Hadoop。
 ## 参考目录
 
-[1] Fuzzy keyword search over en-crypted data in cloud computing. LI J,WANG Q,WANG C,et al. INFOCOM’’10 . 2010
-[2] All-pairs:an abstraction for data-intensive computing on campus grids. MORETTI C,BUI H,HOLLINGSWORTH K,et al. IEEE Transactions on Parallel and Distributed Systems . 2010
-[3]Resource load based stochasticDAGs scheduling mechanism for grid environment. DONG F,,LUO J,SONG A,et al. HPCC 10 . 2010
+[1] Fuzzy keyword search over en-crypted data in cloud computing. LI J,WANG Q,WANG C,et al. INFOCOM’’10 . 2010 .
+[2] All-pairs:an abstraction for data-intensive computing on campus grids. MORETTI C,BUI H,HOLLINGSWORTH K,et al. IEEE Transactions on Parallel and Distributed Systems . 2010 .
+[3]Resource load based stochasticDAGs scheduling mechanism for grid environment. DONG F,,LUO J,SONG A,et al. HPCC 10 . 2010 .
 [4]NETOP:a non-cooperative game basedtopology optimization model towards improving search performance. ZHOU J,LUO J,SONG A. Journal of Internet Technology .
 [5]Google investor relations. http://investor.google.com/financial . 2011
 [6]The cost of acloud:research problems in data center networks. GREENBERG A,HAMILTON J,MALTZ D A,et al. SIGCOMMComput Commun Rev . 2008

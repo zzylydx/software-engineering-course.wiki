@@ -101,23 +101,58 @@ Flume
 提供了分布式、可靠、高效的服务，用于收集、汇总大数据，并将单台计算机的大量数据转移到 HDFS。它基于一个简单而灵活的架构，并提供了数据流的流。它利用简单的可扩展的数据模型，将企业中多台计算机上的数据转移到 Hadoop。
 ## 参考目录
 [1] Fuzzy keyword search over en-crypted data in cloud computing. LI J,WANG Q,WANG C,et al.INFOCOM 10.2010.
+
+
 [2] All-pairs:an abstraction for data-intensive computing on campus grids. MORETTI C,BUI H,HOLLINGSWORTH K,et al. IEEE Transactions on Parallel and Distributed Systems . 2010.
+
+
 [3] Resource load based stochasticDAGs scheduling mechanism for grid environment. DONG F,,LUO J,SONG A,et al. HPCC 10 . 2010.
+
+
 [4] NETOP:a non-cooperative game basedtopology optimization model towards improving search performance. ZHOU J,LUO J,SONG A. Journal of Internet Technology.
+
 [5] Google investor relations. http://investor.google.com/financial . 2011.
+
+
 [6] The cost of acloud:research problems in data center networks. GREENBERG A,HAMILTON J,MALTZ D A,et al. SIGCOMMComput Commun Rev .2008.
+
+
 [7] BCube:a high performance,server-centricnetwork architecture for modular data centers. GUO C,LU G,LI D,et al. SIGCOMM’’09 . 2009
+
+
 [8] About virtual machine templates. http://technet.micro-soft.com/en-us/library/bb740838.aspx . 2011
+
+
 [9] SnowFlock:virtual machine cloning as a first-class cloud primitive. ANDR H,LAGAR-CAVILLA S,WHITNEY J A,et al. ACM TransComput Syst . 2011
+
+
 [10] 分布式环境中数据存储技术的研究[J]. 王伟.  电脑知识与技术. 2014(03)
+
+
 [11] 企业的数据存储[J]. 黄重讯.  乡镇企业研究. 2003(06)
+
+
 [12] 云数据存储技术在气象数据存储中的应用[J]. 王磊,庞谦.  信息通信. 2019(04)
+
+
 [13] 数据存储技术在电力系统中的应用[J]. 石新华,武彬.  河南科技. 2008(03)
+
+
 [14] 政府公共部门大数据存储技术的探索与研究[J]. 苏雳钧,卢伟军.  数字通信世界. 2017(03)
+
+
 [15] 数据存储技术在分布式数据库中的应用[J]. 王建行.  科技信息. 2010(26)
+
+
 [16] 大数据时代数据存储技术的发展[J]. 杨俊生.  电子世界. 2014(05)
+
+
 [17] 基于网格的数据存储技术在数字图书馆中的应用[J]. 张晓艳.  数字技术与应用. 2013(11)
+
+
 [18] 本地存储技术在农业远程监控系统中的集成应用[J]. 张玉亮,杜克明,孙忠富,满庆奎,赵伟,李洪亮.农业网络信息. 2010
+
+
 ##  分工
 云计算发展的起源、发展、成熟 ； 简介 ；陈梦轩
 

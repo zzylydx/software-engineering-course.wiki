@@ -247,15 +247,19 @@ system based on blockchain[C]// IEEE, International Conference on Consumer Elect
 [18]Watanabe H, Fujimura S, Nakadaira A, et al. Blockchain contract: Securing a blockchain applied to smart
 contracts[C]// IEEE International Conference on Consumer Electronics. 2016.  
 ## 分工
-区块链的概念  蒋文田
+摘要 陈梦轩
 
-区块链的发展  张振永
+区块链技术概述&区块链金融领域应用  张振永
 
-区块链的研究现状  李暮琪
+区块链的研究现状  蒋文田
 
-区块链的应用  舒港琪
+区块链的各领域应用现状  李暮琪
 
-ppt以及文章  陈梦轩
+开发框架  舒港琪
+
+ppt  陈梦轩
+
+wiki 张振永
 
 ## 区块链技术ppt
 [区块链ppt](https://github.com/zzylydx/software-engineering-course/blob/master/%E5%8C%BA%E5%9D%97%E9%93%BE%E6%8A%80%E6%9C%AF/%E5%8C%BA%E5%9D%97%E9%93%BE%E6%8A%80%E6%9C%AF11.pptx)

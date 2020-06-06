@@ -251,11 +251,11 @@ contracts[C]// IEEE International Conference on Consumer Electronics. 2016.
 
 区块链的发展  张振永
 
-区块链的研究现状  陈梦轩
+区块链的研究现状  李暮琪
 
 区块链的应用  舒港琪
 
-ppt以及文章  李暮琪
+ppt以及文章  陈梦轩
 
 ## 区块链技术ppt
 [区块链ppt](https://github.com/zzylydx/software-engineering-course/blob/master/%E5%8C%BA%E5%9D%97%E9%93%BE%E6%8A%80%E6%9C%AF/%E5%8C%BA%E5%9D%97%E9%93%BE%E6%8A%80%E6%9C%AF11.pptx)
